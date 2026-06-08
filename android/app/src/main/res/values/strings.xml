@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RecetarioSofi</string>
+    <string name="title_activity_main">RecetarioSofi</string>
+    <string name="package_name">com.sofi.app</string>
+    <string name="custom_url_scheme">com.sofi.app</string>
+</resources>
